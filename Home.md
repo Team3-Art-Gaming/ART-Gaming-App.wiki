@@ -16,8 +16,8 @@ On the top row from left to right, there is no piece then no piece then piece 0 
 # Database (Unkown):
 ## Main Database: Username, Password, Friends, Purchased Packs, Created Map IDs
 
-Phone App(Unity with Vuforia):
+# Phone App(Unity with Vuforia):
 On first time startup, the app will request a login and sync itself with the website account. It will then ask if he player would like to join a game they are currently invited to or display "no active games" and present a check again button. Once logged into a game the app will request from the server a list of module packs used in this map and download any not already in local storage. Once it has all the module packs it will request the current view from the backend. This current view will a list of module pieces, their offset from an origin point and their rotation(90deg increments only). Using that information it will piece together a 3D model and display it to the user.
 
-##Tablet Control App:
+# Tablet Control App:
 This will only be used as a last resort. Hopefully, virtual buttons or a cheap simple handheld controller will suffice for controlling the map and players during games.

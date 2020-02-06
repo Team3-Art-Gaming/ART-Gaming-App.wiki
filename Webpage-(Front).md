@@ -1,0 +1,1 @@
+We will be using React as the framework. The website, as stated, will present a login screen with a registration link for new users; a home portal with navigation links to various features.

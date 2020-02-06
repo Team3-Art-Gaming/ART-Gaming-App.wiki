@@ -1,0 +1,1 @@
+This page contains information regarding user information, store information, storage and security features.

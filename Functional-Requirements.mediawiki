@@ -1,0 +1,37 @@
+This page contains a list and descriptions of our functional requirements.
+
+== Tools/Technologies ==
+
+*LucidCharts: <br/>
+*Unity: <br/>
+*Discord: <br/>
+*React Native: <br/>
+*GitHub: <br/>
+*Google: <br/>
+
+== Functional Requirements ==
+
+<b>ID: FR</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR2</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR3</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR4</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR5</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>

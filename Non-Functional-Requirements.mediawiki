@@ -1,0 +1,26 @@
+This page contains a list and descriptions pertaining to our software's NFR.
+
+<b>ID: NFR1</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: NFR2</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: NFR3</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: NFR4</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>
+
+<b>ID: NFR5</b><br/>
+<i>TITLE: </i><br/>
+<i>DESC: <i><br/>
+<i>DEP: </i><br/>

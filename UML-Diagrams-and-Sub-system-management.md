@@ -1,4 +1,4 @@
 # This page contains links to our UML diagrams and description on how our subsystems link together for the final consumer version.
 
-## Mockuo
-https://www.lucidchart.com/invitations/accept/1a663a42-6b8d-49bb-81d6-f32b827fd1e4
+## Mockup
+https://www.lucidchart.com/documents/view/940604c6-3a14-4b2a-b235-ea999ce663f6

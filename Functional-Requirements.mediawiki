@@ -12,18 +12,18 @@ This page contains a list and descriptions of our functional requirements.
 == Functional Requirements ==
 
 <b>ID: FR1</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
+<i>TITLE: </i>Login<br/>
+<i>DESC: <i>User shall be able to enter a username and password. Once entered those credentials shall be verified against a cloud based repository of know users. If the credentials match user shall be admitted to the home screen. If not user shall receive an error prompt<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR2</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
+<i>TITLE: </i>Account Creation<br/>
+<i>DESC: <i>User shall be able to enter an email, user id and password twice to create a new id. The system shall check if the email contains "@" and ".", the username is unique and the two passwords match.<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR3</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
+<i>TITLE: </i>Home Screen<br/>
+<i>DESC: <i>The system shall have a home screen which shall contain navigation buttons to the friends and maps screens. It shall also contain a list of active games to which the user is invited. The user shall be able to accept an invitation. Doing so shall begin an AR session (covered later). The home screen shall also display the most recent unaccepted friend request along with button for accepting or rejecting the request<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR4</b><br/>

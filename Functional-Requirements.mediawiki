@@ -29,12 +29,12 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR3.1</b><br/>
 <i>TITLE: </i>Friends and Maps buttons<br/>
-<i>DESC: </i>The Friends button shall navigate the user to the Friends screen. The Maps button shall navigate the user to the Maps screen.</br>
+<i>DESC: </i>The Friends button shall navigate the user to the Friends screen. The Maps button shall navigate the user to the Maps screen.<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR3.2</b><br/>
 <i>TITLE: </i>Active Games List<br/>
-<i>DESC: </i>The active games list shall be a scrollable list of all active games to which the user has been invited. Clicking on any game shall activate the Enter Game button.</br>
+<i>DESC: </i>The active games list shall be a scrollable list of all active games to which the user has been invited. Clicking on any game shall activate the Enter Game button.<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR3.3</b><br/>
@@ -44,7 +44,7 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR3.4</b><br/>
 <i>TITLE: </i>Friend Request Notification<br/>
-<i>DESC: </i>The system shall check for unacknowledged friend requests every 15 seconds while the home screen is active. If such a request is found the name of the requester shall be displayed along with buttons to either accept or reject the request.</br>
+<i>DESC: </i>The system shall check for unacknowledged friend requests every 15 seconds while the home screen is active. If such a request is found the name of the requester shall be displayed along with buttons to either accept or reject the request.<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR4</b><br/>

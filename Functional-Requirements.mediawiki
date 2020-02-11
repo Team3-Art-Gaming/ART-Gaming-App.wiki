@@ -23,7 +23,7 @@ This page contains a list and descriptions of our functional requirements.
 <i>DEP: </i><br/>
 
 <b>ID: FR3</b><br/>
-<i>TITLE: </i>Home Screen
+<i>TITLE: </i>Home Screen<br/>
 <i>DESC: <i>The Home Screen shall contain navigation buttons labeled "Friends" and "Maps" screens. It shall also contain a list of active games to which the user is invited. A button labeled "Enter Game" shall be present but disabled. There shall also be a place to display the most recent unaccepted friend request along with button for accepting or rejecting the request.<br/>
 <i>DEP: </i><br/>
 

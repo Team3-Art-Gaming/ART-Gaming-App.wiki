@@ -49,7 +49,12 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR4</b><br/>
 <i>TITLE: </i>Friends Screen<br/>
-<i>DESC: <i>The Friends screen shall contain a search bar for entering a user id and a search button. Once a user has entered a name a pressed search the system shall query the cloud database for possible matches. If one is found it shall be displayed and a send friend request button shall appear. If more than one possible match is found it shall be displayed in a list. Once the user has selected from the list the send friend request button will appear. If no matches are found the user shall be prompted to try another search. Once the user has clicked the send friend request button his name will be added to a list stored in an outstanding requests field in the other user's row on the cloud database. The home screen shall also contain a button allowing the user to return to the home screen.<br/>
+<i>DESC: <i>The Friends screen shall contain a search bar for entering a user id and a search button. The home screen shall also contain a button allowing the user to return to the home screen.<br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR4.1</b><br/>
+<i>TITLE: </i>Search Bar<br/>
+<i>DESC: <i>Once a user has entered a name a pressed search the system shall query the cloud database for possible matches. If one is found it shall be displayed and a send friend request button shall appear. If more than one possible match is found it shall be displayed in a list. Once the user has selected from the list the send friend request button will appear. If no matches are found the user shall be prompted to try another search. Once the user has clicked the send friend request button his name will be added to a list stored in an outstanding requests field in the other user's row on the cloud database. <br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR5</b><br/>

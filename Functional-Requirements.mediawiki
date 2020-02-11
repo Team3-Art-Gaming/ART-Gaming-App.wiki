@@ -39,7 +39,7 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR3.3</b><br/>
 <i>TITLE: </i>Enter Game Button<br/>
-<i>DESC: </i>When clicked the Enter Game button shall display multiple npc pawns to choose from clicking on any of them will take the user to the AR display as a player with control of the pawn they chose.</br>
+<i>DESC: </i>When clicked the Enter Game button shall display multiple npc pawns to choose from clicking on any of them will take the user to the AR display as a player with control of the pawn they chose.<br/>
 <i>DEP: </i><br/>
 
 <b>ID: FR3.4</b><br/>

@@ -26,12 +26,12 @@ This page contains a list and descriptions of our functional requirements.
 <i>TITLE: </i>Home Screen<br/>
 <i>DESC: <i>The Home Screen shall contain navigation buttons labeled "Friends" and "Maps" screens. It shall also contain a list of active games to which the user is invited. A button labeled "Enter Game" shall be present but disabled. There shall also be a place to display the most recent unaccepted friend request along with button for accepting or rejecting the request.<br/>
 <i>DEP: </i><br/>
-
+<tab>
 <b>ID: FR3.1</b><br/>
 <i>TITLE: </i>Friends and Maps buttons<br/>
 <i>DESC: </i>The Friends button shall navigate the user to the Friends screen. The Maps button shall navigate the user to the Maps screen.<br/>
 <i>DEP: </i><br/>
-
+<tab/>
 <b>ID: FR3.2</b><br/>
 <i>TITLE: </i>Active Games List<br/>
 <i>DESC: </i>The active games list shall be a scrollable list of all active games to which the user has been invited. Clicking on any game shall activate the Enter Game button.<br/>

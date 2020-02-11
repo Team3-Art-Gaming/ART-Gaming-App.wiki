@@ -2,13 +2,13 @@ This page contains a list and descriptions of our functional requirements.
 
 == Tools/Technologies ==
 
-*LucidCharts: <br/>
-*Unity: <br/>
+*LucidCharts: A graphical website that gives you the freedom to create charts, graphs, and for this course, UML Diagrams for Use Cases, Class, and Sequential Diagrams<br/>
+*Unity: A C# Game Editor that gives content creators the opportunity to create games of their choice. We plan to use Unity to create an Android/iOS application that gives you access to the login page, homepage, the game itself, etc.<br/>
 *Node.JS: <br/>
 *MongoDB: <br/>
-*Discord: <br/>
-*GitHub: <br/>
-*Google: <br/>
+*Discord: A Gaming Communication Application that gives us access to communicate with our teammates anywhere at anytime. This is mostly used for communication purposes to give insights of other members on the progress on their contribution of the project.<br/>
+*GitHub: A collab sharing website that gives partners the freedom to share their work online, and understanding what are the kind of things we have to do, what we can share, what we can get back at a certain time period when committed, and more.<br/>
+*Google: A mighty search engine that helps us find the materials, tools, technologies, and cloud saving.<br/>
 
 == Functional Requirements ==
 

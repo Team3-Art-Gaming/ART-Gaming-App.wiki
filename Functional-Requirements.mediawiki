@@ -24,7 +24,27 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR3</b><br/>
 <i>TITLE: </i>Home Screen<br/>
-<i>DESC: <i>The system shall have a home screen which shall contain navigation buttons to the Friends and Maps screens. It shall also contain a list of active games to which the user is invited. The user shall be able to accept an invitation. Doing so shall begin an AR session (covered later). The home screen shall also display the most recent unaccepted friend request along with button for accepting or rejecting the request. While the home screen is open the system shall ping the database every 15 seconds checking for new friend requests.<br/>
+<i>DESC: <i>The Home Screen shall contain navigation buttons labeled "Friends" and "Maps" screens. It shall also contain a list of active games to which the user is invited. A button labeled "Enter Game" shall be present but disabled. There shall also be a place to display the most recent unaccepted friend request along with button for accepting or rejecting the request.<br/>
+<i>DEP: </i><br/>
+
+<b>ID: FR3.1</b><br/>
+<i>TITLE: </i>Friends and Maps buttons<br/>
+<i>DESC: </i>The Friends button shall navigate the user to the Friends screen. The Maps button shall navigate the user to the Maps screen.</br>
+<i>DEP: </i><br/>
+
+<b>ID: FR3.2</b><br/>
+<i>TITLE: </i>Active Games List<br/>
+<i>DESC: </i>The active games list shall be a scrollable list of all active games to which the user has been invited. Clicking on any game shall activate the Enter Game button.</br>
+<i>DEP: </i><br/>
+
+<b>ID: FR3.3</b><br/>
+<i>TITLE: </i>Enter Game Button<br/>
+<i>DESC: </i>When clicked the Enter Game button shall display multiple npc pawns to choose from clicking on any of them will take the user to the AR display as a player with control of the pawn they chose.</br>
+<i>DEP: </i><br/>
+
+<b>ID: FR3.4</b><br/>
+<i>TITLE: </i>Friend Request Notification<br/>
+<i>DESC: </i>The system shall check for unacknowledged friend requests every 15 seconds while the home screen is active. If such a request is found the name of the requester shall be displayed along with buttons to either accept or reject the request.</br>
 <i>DEP: </i><br/>
 
 <b>ID: FR4</b><br/>

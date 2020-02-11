@@ -15,64 +15,64 @@ This page contains a list and descriptions of our functional requirements.
 <b>ID: FR1</b><br/>
 <i>TITLE: </i>Login<br/>
 <i>DESC: <i>User shall be able to enter a username and password. Once entered those credentials shall be verified against a cloud based repository of know users. If the credentials match user shall be admitted to the home screen. If not user shall receive an error prompt<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR2</b><br/>
 <i>TITLE: </i>Account Creation<br/>
 <i>DESC: <i>User shall be able to enter an email, user id and password twice to create a new id. The system shall check if the email contains "@" and ".", the username is unique and the two passwords match.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR3</b><br/>
 <i>TITLE: </i>Home Screen<br/>
 <i>DESC: <i>The Home Screen shall contain navigation buttons labeled "Friends" and "Maps" screens. It shall also contain a list of active games to which the user is invited. A button labeled "Enter Game" shall be present but disabled. There shall also be a place to display the most recent unaccepted friend request along with button for accepting or rejecting the request.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR3.1</b><br/>
 <i>TITLE: </i>Friends and Maps buttons<br/>
 <i>DESC: </i>The Friends button shall navigate the user to the Friends screen. The Maps button shall navigate the user to the Maps screen.<br/>
-<i>DEP: </i><br/>
+<i>DEP: FR3</i><br/>
 
 <b>ID: FR3.2</b><br/>
 <i>TITLE: </i>Active Games List<br/>
 <i>DESC: </i>The active games list shall be a scrollable list of all active games to which the user has been invited. Clicking on any game shall activate the Enter Game button.<br/>
-<i>DEP: </i><br/>
+<i>DEP: FR3</i><br/>
 
 <b>ID: FR3.3</b><br/>
 <i>TITLE: </i>Enter Game Button<br/>
 <i>DESC: </i>When clicked the Enter Game button shall display multiple npc pawns to choose from clicking on any of them will take the user to the AR display as a player with control of the pawn they chose.<br/>
-<i>DEP: </i><br/>
+<i>DEP: FR3</i><br/>
 
 <b>ID: FR3.4</b><br/>
 <i>TITLE: </i>Friend Request Notification<br/>
 <i>DESC: </i>The system shall check for unacknowledged friend requests every 15 seconds while the home screen is active. If such a request is found the name of the requester shall be displayed along with buttons to either accept or reject the request.<br/>
-<i>DEP: </i><br/>
+<i>DEP: FR3</i><br/>
 
 <b>ID: FR4</b><br/>
 <i>TITLE: </i>Friends Screen<br/>
 <i>DESC: <i>The Friends screen shall contain a search bar for entering a user id and a search button. The home screen shall also contain a button allowing the user to return to the home screen.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR4.1</b><br/>
 <i>TITLE: </i>Search Bar<br/>
 <i>DESC: <i>Once a user has entered a name a pressed search the system shall query the cloud database for possible matches. If one is found it shall be displayed and a send friend request button shall appear. If more than one possible match is found it shall be displayed in a list. Once the user has selected from the list the send friend request button will appear. If no matches are found the user shall be prompted to try another search. Once the user has clicked the send friend request button his name will be added to a list stored in an outstanding requests field in the other user's row on the cloud database. <br/>
-<i>DEP: </i><br/>
+<i>DEP: FR4</i><br/>
 
 <b>ID: FR5</b><br/>
 <i>TITLE: </i>Maps Screen<br/>
 <i>DESC: <i>The Maps screen shall have a text entry box at the top along with a create new button. While the text field is empty or contains a string that matches an already created map, the create new button shall be greyed out. Once unique text is inputed the button shall become active. Clicking it shall take the user to the Edit Map screen with blank data. Bellow the text input shall be a list of previously created maps. Below those shall be buttons titled "Edit" and "Launch". Before the user selects a map from the list both buttons will be greyed out. Once the user has selected, both shall become active. Clicking the Edit button shall take users to the Edit Map screen with the data for to level to loaded. Clicking on the Launch button shall take the user to the Select Friends screen.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR6</b><br/>
 <i>TITLE: </i>Edit Map Screen<br/>
 <i>DESC: <i>The Edit Map screen shall be broken into 3 parts. A menu bar, a piece selection list, and the map view. The menu bar at the top shall contain buttons to save the current map, return to the home screen, remove a piece from the currently selected square, rotate the piece in the currently selected square, and zooming the map in and out. The piece selection list shall be a vertically scrolling list of all pieces that can be placed in the currently selected square. The map view shall contain many squares laid out in a grid. These squares shall be populated with pieces from the data about the map. In total maps will contain 1000x1000 squares. Users will only look at a fraction of those by using the zoom buttons. Clicking a square shall make it the currently active square.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR7</b><br/>
 <i>TITLE: </i>Select Friends Screen<br/>
 <i>DESC: <i>The Select Friends screen shall contain a list of the user's friends. Clicking on a name shall toggle highlighting that name. When at least one person's name is highlighted, a Send Invited button shall become active.<br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: FR8</b><br/>
 <i>TITLE: </i>AR<br/>
 <i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>DEP: NONE</i><br/>

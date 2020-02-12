@@ -51,7 +51,8 @@ The app will send a name when requesting a new map be made. A blank entry with t
 ### Launch Game
 The app will send a map name when requesting a game be set to active. A unique active game key should be generated and sent back to facilitate further communications about this active game. In addition the entire map layout should be sent to the DM and a hashcode for the current setup should be generated and shared.
 ## Invite Friends Screen
-### The app can send a user name and active game key to invite players to a game.
+### Send invite
+The app can send a user name and active game key to invite players to a game.
 ## AR - DM
 ### When the DM clicks the set button the app will send the current state of the viewport, visible rooms, creatures and players. The DB will record these as the new state of the board and generate a new hashcode which it will store and return to the DM.
 ## AR - Player

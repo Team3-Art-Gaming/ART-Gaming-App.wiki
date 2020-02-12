@@ -54,9 +54,11 @@ The app will send a map name when requesting a game be set to active. A unique a
 ### Send invite
 The app can send a user name and active game key to invite players to a game.
 ## AR - DM
-### When the DM clicks the set button the app will send the current state of the viewport, visible rooms, creatures and players. The DB will record these as the new state of the board and generate a new hashcode which it will store and return to the DM.
+### Set state of map
+When the DM clicks the set button the app will send the current state of the viewport, visible rooms, creatures and players. The DB will record these as the new state of the board and generate a new hashcode which it will store and return to the DM.
 ## AR - Player
-### When the player clicks the set button the app will send the new position of his character. The DB will store this new info and generate a new hashcode for the state of the map.
+### Set state of player
+When the player clicks the set button the app will send the new position of his character. The DB will store this new info and generate a new hashcode for the state of the map.
 ## AR - Everyone
 ### Constant Ping
 The app will ping every 15 seconds with what it believes is the current hashcode of the level.  If the hashcode has changed the state will be returned to the app.  

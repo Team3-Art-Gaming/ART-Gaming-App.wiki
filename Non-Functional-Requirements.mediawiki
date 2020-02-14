@@ -1,26 +1,26 @@
-This page contains a list and descriptions pertaining to our software's NFR.
+This page contains a list and descriptions pertaining to our software's NFR. We will continue to add more to the page as soon as more requirements and updates are being met
 
 <b>ID: NFR1</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>TITLE: Communication</i><br/>
+<i>DESC: All calls to the back-end should return a response within 3 seconds.<i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: NFR2</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>TITLE: Security</i><br/>
+<i>DESC: All passwords need to be encrypted for protection purposes.<i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: NFR3</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>TITLE: Portability</i><br/>
+<i>DESC: The game shall only be Android compatible, as of this moment, and as soon as the Android version runs successfully, we might transfer the same work over to iOS devices<i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: NFR4</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>TITLE: Languages</i><br/>
+<i>DESC: The actual game itself shall be running on Unity, which is a C# language, and Node.js is written in Javascript to provide the back-end.<i><br/>
+<i>DEP: NONE</i><br/>
 
 <b>ID: NFR5</b><br/>
-<i>TITLE: </i><br/>
-<i>DESC: <i><br/>
-<i>DEP: </i><br/>
+<i>TITLE: Efficiency</i><br/>
+<i>DESC: The game shall keep and maintain the Vuforia Engine of the AR portion intact, and the game should upload the tabletop image in less than 5 seconds.<i><br/>
+<i>DEP: NONE</i><br/>

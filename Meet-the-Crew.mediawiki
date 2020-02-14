@@ -1,0 +1,14 @@
+== Front End ==
+
+*<b><i>Gerardo Gonzalez: </i></b>
+**Profile: https://github.com/Gerry300</i></b>
+*<b><i>Marc Herdman: </i></b>
+**<b><i>Profile: https://github.com/MarcHerdman</i></b>
+*<b><i>Kevin Chan: </i></b>
+**<b><i>Profile: https://github.com/kevinwp55</i></b>
+
+== Back End == 
+*<b><i>Alex Orozco:</i></b>
+**<b><i>Profile: https://github.com/7767alex</i></b> 
+*<b><i>Kevin Chan: </i></b>
+**<b><i>Profile: https://github.com/kevinwp55</i></b>

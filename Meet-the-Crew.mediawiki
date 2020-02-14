@@ -1,14 +1,28 @@
 == Front End ==
 
-*<b><i>Gerardo Gonzalez: </i></b>
-**Profile: https://github.com/Gerry300</i></b>
-*<b><i>Marc Herdman: </i></b>
-**<b><i>Profile: https://github.com/MarcHerdman</i></b>
-*<b><i>Kevin Chan: </i></b>
-**<b><i>Profile: https://github.com/kevinwp55</i></b>
+*<b><i>Gerardo Gonzalez: </i></b><br/>
+**<b><i>Profile: https://github.com/Gerry300</i></b><br/>
 
-== Back End == 
-*<b><i>Alex Orozco:</i></b>
-**<b><i>Profile: https://github.com/7767alex</i></b> 
-*<b><i>Kevin Chan: </i></b>
-**<b><i>Profile: https://github.com/kevinwp55</i></b>
+*<b><i>Marc Herdman: </i></b><br/>
+**<b><i>Profile: https://github.com/MarcHerdman</i></b><br/>
+
+*<b><i>Kevin Chan: </i></b><br/>
+**<b><i>Profile: https://github.com/kevinwp55</i></b><br/>
+
+== Back End ==
+
+*<b><i>Alex Orozco:</i></b><br/>
+**<b><i>Profile: https://github.com/7767alex</i></b><br/>
+
+*<b><i>Kevin Chan: </i></b><br/>
+**<b><i>Profile: https://github.com/kevinwp55</i></b><br/>
+
+== Supervisors == 
+
+*<b><i>Abhilash Maddukuri: </i></b><br/>
+**<b><i>Profile: https://github.com/abhilashmaddukuriFresnoState</i></b><br/>
+
+*<b><i>Shih-Hsi “Alex” Liu</i></b><br/>
+**<b><i>Profile: https://github.com/shliucsufresno</I></b><br/>
+
+== ==

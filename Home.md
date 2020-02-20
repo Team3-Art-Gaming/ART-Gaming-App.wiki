@@ -5,7 +5,7 @@ This project sets out to create an augmented reality tabletop roleplaying enviro
 The project uses Unity to facilitate users creating maps, finding friends, inviting them to join games and viewing the virtual display. A handheld controller will allow for allow for interaction with the virtual terrain. A backend database will store information about friendships, custom maps, and current games. Node.js will be used to coordinate the app with the DB.
 
 # Database (Unkown):
-Main Database: Username, Password, Friends, Purchased Packs, Created Map IDs
+<a href="https://github.com/Team3-Art-Gaming/Server/wiki/Database">Database Wiki</a>
 
 # Phone App(Unity with Vuforia):
 On first time startup, the app will request a login and sync itself with the website account. It will then ask if he player would like to join a game they are currently invited to or display "no active games" and present a check again button. Once logged into a game the app will request from the server a list of module packs used in this map and download any not already in local storage. Once it has all the module packs it will request the current view from the backend. This current view will a list of module pieces, their offset from an origin point and their rotation(90deg increments only). Using that information it will piece together a 3D model and display it to the user.

@@ -11,7 +11,10 @@ Main Database: Username, Password, Friends, Purchased Packs, Created Map IDs
 On first time startup, the app will request a login and sync itself with the website account. It will then ask if he player would like to join a game they are currently invited to or display "no active games" and present a check again button. Once logged into a game the app will request from the server a list of module packs used in this map and download any not already in local storage. Once it has all the module packs it will request the current view from the backend. This current view will a list of module pieces, their offset from an origin point and their rotation(90deg increments only). Using that information it will piece together a 3D model and display it to the user.
 
 ## Controlling with simple controller. 
-The DM will be able to see an arrow hovering over the map that no one else can see. He will be able to move that arrow with a D-Pad. Above the arrow will be an icon indicating the type of peices it is currently set to interact with. One button on the controller will cycle through the different types of pieces the DM can interact with. When the arrow is over a piece of the currently selected type it will highlight. Pressing another button on the control will grab the piece. The DM can then move it around. When he is done making all the changes. He will press and hold another button to send the changes to the server.
+### DM
+The DM will be able to see an arrow hovering over the map that no one else can see. He will be able to move that arrow with a D-Pad. Above the arrow will be an icon indicating the type of peices it is currently set to interact with. One button on the controller will cycle through the different types of pieces the DM can interact with. When the arrow is over a piece of the currently selected type it will highlight. Pressing another button on the control will grab the piece. The DM can then move it around. When he is done making all the changes. He will press and hold another button to send the changes to the server. 
+### Players
+The players will only have control of their own piece. Moving the Dpad will automatically move their piece. Pressing and holding a button on the controller will send the pieces new position to the server.
 
 # Calls To The Back End.
 ## Home Screen:

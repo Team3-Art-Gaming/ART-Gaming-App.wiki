@@ -4,7 +4,7 @@ Welcome to the ART-Gaming-App wiki!
 This project sets out to create an augmented reality tabletop roleplaying environment that players can use along with their favorite pen and paper role-playing games. Using a custom app on their phones and a special headset, players will be able to see virtual terrains, dungeons, towns, monsters, NPCs, and their own characters overlayed on any real-world table.
 The project uses Unity to facilitate users creating maps, finding friends, inviting them to join games and viewing the virtual display. A handheld controller will allow for allow for interaction with the virtual terrain. A backend database will store information about friendships, custom maps, and current games. Node.js will be used to coordinate the app with the DB.
 
-# Database (Unkown):
+# Database:
 <a href="https://github.com/Team3-Art-Gaming/Server/wiki/Database">Database Wiki</a>
 
 # Phone App(Unity with Vuforia):

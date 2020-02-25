@@ -12,15 +12,15 @@ This page contains a list and descriptions pertaining to our software's NFR. We 
 
 <b>ID: NFR3</b><br/>
 <i>TITLE: Portability</i><br/>
-<i>DESC: The game shall only be Android compatible, as of this moment, and as soon as the Android version runs successfully, we might transfer the same work over to iOS devices<i><br/>
+<i>DESC: While currently the software is only intended for Andriod phones future plans may call for an iOS version. For that reason, software shall not use any features not available on iOS.<i><br/>
 <i>DEP: NONE</i><br/>
 
 <b>ID: NFR4</b><br/>
 <i>TITLE: Languages</i><br/>
-<i>DESC: The actual game itself shall be running on Unity, which is a C# language, and Node.js is written in Javascript to provide the back-end.<i><br/>
+<i>DESC: The app will make use of Vuforia for Unity. All Unity code will be written in C#. Backend will rely on Node.JS and FireDB<i><br/>
 <i>DEP: NONE</i><br/>
 
 <b>ID: NFR5</b><br/>
 <i>TITLE: Efficiency</i><br/>
-<i>DESC: The game shall keep and maintain the Vuforia Engine of the AR portion intact, and the game should upload the tabletop image in less than 5 seconds.<i><br/>
+<i>DESC: The app shall maintain a record of those assets which it already has and request from the DB only those which it needs.<i><br/>
 <i>DEP: NONE</i><br/>

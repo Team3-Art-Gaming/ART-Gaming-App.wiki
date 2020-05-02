@@ -5,8 +5,8 @@ This page contains a list and descriptions of our functional requirements.
 *LucidCharts: A graphical website that gives you the freedom to create charts, graphs, and for this course, UML Diagrams for Use Cases, Class, and Sequential Diagrams<br/>
 *Unity: A C# Game Editor that gives content creators the opportunity to create games of their choice. We plan to use Unity to create an Android/iOS application that gives you access to the login page, homepage, the game itself, etc.<br/>
 *Node.JS: An open-source Javascript platform that gives members the freedom to create programs in Chrome's V8 Javascript engine. Its purpose is to communicating with the server in case something happened.<br/>
-*MongoDB: An online database that is meant to keep track of new and existing members that created accounts for the ART Gaming App. Its purpose is to keep track and record, what members are not active on the servers, and keeping it updated to maintain a decent amount of members using the app at the same time.<br/>
-*Discord: A Gaming Communication Application that gives us access to communicate with our teammates anywhere at anytime. This is mostly used for communication purposes to give insights of other members on the progress on their contribution of the project.<br/>
+*Firebase: An online database that is meant to keep track of new and existing members that created accounts for the ART Gaming App. Its purpose is to keep track and record, what members are not active on the servers, and keeping it updated to maintain a decent amount of members using the app at the same time.<br/>
+*Discord: A Gaming Communication Application that gives us access to communicate with our teammates anywhere at anytime. This is mostly used for communication purposes to give insights of other members on the progress on their contribution of the project. Also have screen share and voice chat functions to talk to teammates in real time, and screen share code from other's computer screen to give input and finding bugs and errors.<br/>
 *GitHub: A collab sharing website that gives partners the freedom to share their work online, and understanding what are the kind of things we have to do, what we can share, what we can get back at a certain time period when committed, and more.<br/>
 *Google: A mighty search engine that helps us find the materials, tools, technologies, and cloud saving.<br/>
 
@@ -74,5 +74,5 @@ This page contains a list and descriptions of our functional requirements.
 
 <b>ID: FR8</b><br/>
 <i>TITLE: </i>AR<br/>
-<i>DESC: <i><br/>
+<i>DESC: <i>The AR is meant to be used by the Vuforia Camera and captured the essence of a selected icon created by one of our teammates and to capture the essence of the battlefield in real time. Making sure that the image stays intact and not out of bound of the AR camera.<br/>
 <i>DEP: NONE</i><br/>

@@ -17,7 +17,7 @@ This page contains a list and descriptions pertaining to our software's NFR. We 
 
 <b>ID: NFR4</b><br/>
 <i>TITLE: Languages</i><br/>
-<i>DESC: The app will make use of Vuforia for Unity. All Unity code will be written in C#. Backend will rely on Node.JS and FireDB<i><br/>
+<i>DESC: The app will make use of Vuforia for Unity. All Unity code will be written in C#. Backend will rely on Node.JS and Firebase.<i><br/>
 <i>DEP: NONE</i><br/>
 
 <b>ID: NFR5</b><br/>
